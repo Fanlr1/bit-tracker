@@ -94,7 +94,7 @@ Efinity 2026.1 打开 fpga/gfx2_system.xml
 
 | 部分 | 许可 |
 |---|---|
-| RTL / 固件 / 工具源码 | **MITNC-1.0**（source-available；见 `LICENSE`）|
+| RTL / 固件 / 工具源码 | **MITNC-1.1**（MIT + No Capture；source-available，非 OSI；见 `LICENSE`）|
 | 文档 | CC-BY 4.0 |
 | 精灵素材（DawnLike）| **CC-BY 4.0**，署名 DawnBringer |
 | 中文字模 | **SIL OFL 1.1**（Noto Sans SC 渲染）|
